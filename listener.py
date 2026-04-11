@@ -29,7 +29,7 @@ def printer():
 
 # Entry point
 if __name__ == "__main__":
-    modelpath, modelarch = moonshine_voice.get_model_for_language("es")
+    modelpath, modelarch = moonshine_voice.get_model_for_language("en")
 
     # We need the MICtranscriber for live transcription from the microphone.
     transcriber = moonshine_voice.MicTranscriber(model_path=modelpath, model_arch=modelarch)
